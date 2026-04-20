@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>cafe landing page</title>
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;900&display=swap" rel="stylesheet">
+<style>
+    body {
+      height: 100vh;
+      width: 100vw;
+      padding: 0;
+      margin: 0;
+      overflow-x: hidden;
+    }
+    .header{
+        width: 100%;
+        height: 100px;
+        background-color: #2C1810;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;   
+    }
+    .logo{
+        color: #F5E6D3;
+        padding: 10px;
+        margin-left: 40px;
+    }
+    .navbar ul{
+        color: #F5E6D3;
+        list-style: none;
+        display: flex;
+        gap: 30px;
+        margin: 0;
+        padding: 0;
+        margin-right: 40px;
+        margin-top: 40px;
+        
+    }
+    #hand{
+    color: #F5E6D3;
+    }
+    .container{
+        
+        text-align: center;
+        color: white;
+        
+        background-image: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200&q=80');
+        background-size: cover;       
+        background-repeat: no-repeat; 
+        background-position: center;
+        width: 100%;
+        padding: 100px 0px;
+    }
+    #btn {
+        background-color: #D4824E;
+        padding: 7px;
+        color: white;
+        width: 100px;
+        border: 0;
+    }
+    .card{
+        display: flex;
+        flex-direction: row;
+        
+        justify-content: space-between;
+        width: 100%;
+    }
+    #card1{
+        background-color: #F5E6D3;
+        text-align: center;
+        padding: 5px;
+        width: 33%;
+        border-right: 2px solid #8B5E3C;
+        
+    }
+    #card1 h4{
+        color: #2C1810;
+    }
+    #card1 h5{
+        color: #8B5E3C;
+    }
+    #card2{
+        background-color: #F5E6D3;
+        text-align: center;
+        padding: 5px;
+        width: 33%;
+        border-right: 2px solid #8B5E3C;       
+    }
+    #card2 h4{
+        color: #2C1810;
+    }
+    #card2 h5{
+        color: #8B5E3C;
+    }
+    #card3{
+        background-color: #F5E6D3;
+        text-align: center;
+        padding: 5px;
+        width: 33%;
+    }
+    #card3 h4{
+        color: #2C1810;
+    }
+    #card3 h5{
+        color: #8B5E3C;
+    }
+    footer{
+        height: 55px;
+        width: 100vw;
+        background-color: #7d5f49;
+        color: #F5E6D3;
+        text-align: center;
+        padding-top: 40px;
+        /*position: fixed;
+        bottom: 0;*/
+    }
+    .emg{
+        margin-top: 10px;
+    }
+    
+</style>
+    </head>
+    <body>
+        <div class="header">
+            <div class="logo">
+                <h2>BREWS</h2>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li>Menu</li>
+                    <li>About</li>
+                    <li>Find Us</li>
+                </ul>
+            </nav>
+        </div>
+        <div class="container">
+            <h1 id="every">Every Sip, a Story.</h1>
+            <h5 id="hand">Handcrafted coffee, roasted with love in small batches</h5>
+            <button id="btn">Order Now</button>
+        </div>
+        <div class="card">
+            <div id="card1">
+                <div class="emg">☕</div>
+                <h4>Single Origin</h4>
+                <h5>Premium estate beans sourced directly from Ethiopian farms.</h5>
+            </div>
+            <div id="card2">
+                <div class="emg">🧊</div>
+                <h4>Cold Brew</h4>
+                <h5>Slow-steeped for 18 hours for a smooth, bold finish.</h5>
+            </div>
+            <div id="card3">
+                <div class="emg">🌱</div>
+                <h4>Seasonal Blends</h4>
+                <h5>Rotating small-batch roasts celebrating each harvest.</h5>
+            </div>
+        </div>
+        <footer>© 2025 BREWS Coffee Co. All rights reserved.</footer>
+    </body>
+</html>
